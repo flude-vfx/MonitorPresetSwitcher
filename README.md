@@ -1,5 +1,7 @@
 # Monitor Preset Switcher
 
+<img width="754" height="515" alt="Screenshot 2026-12-01 224929" src="https://github.com/user-attachments/assets/346f9c41-df44-4ad7-9b72-10ea9157e61d" />
+
 A portable Windows utility for saving and restoring NVIDIA Surround/Panoramic display layouts and the associated Windows desktop arrangement.
 
 It is designed for people who regularly move between independent displays and a Surround setup with an extra monitor.
